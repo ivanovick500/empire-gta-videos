@@ -9,3 +9,4 @@
 .claude/settings.json.bak-*
 .claude-flow/metrics/
 engine-real/.claude-flow/
+.claude-flow/policy/
