@@ -127,7 +127,10 @@
     "allow": [
       "Bash(npx @claude-flow*)",
       "Bash(npx claude-flow*)",
-      "mcp__claude-flow__*"
+      "mcp__claude-flow__*",
+      "mcp__Metricool_Social_Media_Management__createScheduledPost",
+      "mcp__Metricool_Social_Media_Management__updateScheduledPost",
+      "mcp__Metricool_Social_Media_Management__getScheduledPosts"
     ],
     "deny": [
       "Read(./.env)",
